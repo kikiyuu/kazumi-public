@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="clothes dummy 1">
+  <rect width="800" height="1000" fill="#e8dfd4"/>
+  <rect x="180" y="160" width="440" height="680" rx="8" fill="#c9b29a"/>
+  <path d="M260 220 C320 360, 480 360, 540 220" fill="none" stroke="#8d7460" stroke-width="8"/>
+  <text x="40" y="960" fill="#6b5b4d" font-family="Georgia, serif" font-size="22">DUMMY / CLOTHES</text>
+</svg>

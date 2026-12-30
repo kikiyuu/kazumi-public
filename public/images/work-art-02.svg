@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="art dummy 2">
+  <rect width="800" height="1000" fill="#e4dbd0"/>
+  <rect x="100" y="120" width="600" height="720" fill="#d2c2b0" stroke="#6f5f4f" stroke-width="12"/>
+  <rect x="180" y="220" width="180" height="220" fill="#9d8570"/>
+  <rect x="400" y="340" width="220" height="280" fill="#86705c"/>
+  <text x="40" y="960" fill="#6b5b4d" font-family="Georgia, serif" font-size="22">DUMMY / ART</text>
+</svg>
